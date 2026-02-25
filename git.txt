@@ -1,0 +1,14 @@
+git checkout main
+git pull
+git checkout -b day-02-hooks
+# code
+git add .
+git commit -m "Day 02: Hooks"
+git push -u origin day-02-hooks
+
+
+#merge
+git checkout main
+git pull origin main
+git merge day-01-basics
+git push
