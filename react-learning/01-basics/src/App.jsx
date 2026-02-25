@@ -1,4 +1,5 @@
-import Greet from "./hello"
+import Greet from "./Hello"
+import Dummy from "./Dub"
 
 function App() {
   return (
@@ -6,6 +7,7 @@ function App() {
       <Greet/>
       <h1>Hello Anshu 👋</h1>
       <p>Day 01 - React Basics</p>
+      <Dummy/>
     </div>
   )
 }
